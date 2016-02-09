@@ -1,1 +1,1 @@
- "TrainingManagement"
+Configuration "TrainingManagement"
